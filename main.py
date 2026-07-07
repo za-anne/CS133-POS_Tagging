@@ -1,55 +1,58 @@
+
+
 # KANKANAEY ARRAY-BASED POS TAGGER
 
 
 # POS Wordsssssssss tag thingy
 
-V = [
+verb = [
     "mangan", "umay", "umali", "mapan", "agadal", "agtrabaho", "agbasa", "agsurat", "aguray",
     "agannad", "ay-ayaten", "sumaa-am", "laydem", "am-amagen"
 ]
 
 
-PRO = [
+pronoun = [
     "ak", "ka", "taka", "kami", "kayo", "da", "mo", "na"
 ]
 
-PRE = [
+preposition = [
     "ed",
 ]
 
 
-ADJ = [
+adjective = [
     "nasayaat", "naimas", "napintas", "nabisin", "nabannog", "nalasat", "naliday", "wani"
 ]
 
-ADV = [
+adverb = [
 
 ]
 
 
-N = [
+noun = [
     "balay", "eskwelaan", "ina", "ama", "danum", "ubing", "beey"
 ]
 
-Q = [
+question = [
     "pig-an", "intoy", "sinoy"
 ]
 
 
-particles = [
+particle = [
     "ta", "ngarud"
 ]
 
 
-NE = [
+negation = [
     "saan", "awan"
 ]
 
 
-IN = [
+interjection = [
     "kumusta", "ay"
 ]
 
+# determiner
 
 # ============================================
 # POS Tagging Function
@@ -64,42 +67,42 @@ def pos_tag(sentence):
 
     for word in words:
 
-        if word in V:
-            tag = "VERB"
+        if word in verb:
+            tag = "V"
 
-        elif word in PRO:
-            tag = "PRONOUN"
+        elif word in pronoun:
+            tag = "PRO"
 
-        elif word in PRE:
-            tag = "PREPOSITION"
+        elif word in preposition:
+            tag = "PRE"
 
-        elif word in ADJ:
-            tag = "ADJECTIVE"
+        elif word in adjective:
+            tag = "ADJ"
 
-        elif word in ADV:
-            tag = "ADVERB"
+        elif word in adverb:
+            tag = "ADV"
 
-        elif word in N:
-            tag = "NOUN"
+        elif word in noun:
+            tag = "N"
 
-        elif word in Q:
-            tag = "QUESTION WORD"
+        elif word in question:
+            tag = "Q"
 
-        elif word in particles:
-            tag = "PARTICLE"
+        elif word in particle:
+            tag = "PAR"
 
-        elif word in NE:
-            tag = "NEGATION"
+        elif word in negation:
+            tag = "NE"
 
-        elif word in IN:
-            tag = "INTERJECTION"
+        elif word in interjection:
+            tag = "IN"
 
         # Rules for unknown words???
         elif word.startswith("ag"):
-            tag = "VERB"
+            tag = "V"
 
         elif word.startswith("na"):
-            tag = "ADJECTIVE"
+            tag = "ADJ"
 
         else:
             tag = "UNKNOWN"
