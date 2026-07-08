@@ -4,7 +4,7 @@ import re
 
 lexicon = pd.read_csv("kankanaey-lexicon.csv")
 
-file = pd.read_csv("test-133.csv")
+file = pd.read_csv("kankanaey-sentences.csv")
 counter = Counter()
 
 lexicon_dict = dict(zip(lexicon["Word"].str.lower(), lexicon["POS"]))
@@ -35,5 +35,4 @@ for word in unique_words:
 
 
 results = pd.DataFrame(results)
-
-print(results)
+results.to_csv("kankanaey-word-count.csv", index=False)
