@@ -8,8 +8,8 @@ nltk.download('averaged_perceptron_tagger_eng')
 nltk.download('universal_tagset')
 
 # Open input CSV file and create output CSV file
-with open("english-translations - english-translations.csv", "r", encoding="utf-8") as infile, \
-     open("pos_tagged_output.csv", "w", newline="", encoding="utf-8") as outfile:
+with open("additional-english.csv", "r", encoding="utf-8-sig") as infile, \
+     open("additional-english-pos.csv", "w", newline="", encoding="utf-8") as outfile:
 
     reader = csv.DictReader(infile)
     

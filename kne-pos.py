@@ -1,24 +1,21 @@
 import pandas as pd
 lexicon = pd.read_csv("kankanaey-lexicon.csv")
+corpus = pd.read_csv("additional-kne.csv")
 
 word_tags ={}
 for _, row in lexicon.iterrows():
     if pd.isna(row["Word"]):
         continue
-    word = str(row["Word"]).lower().strip()
-    pos = str(row["POS"]).strip()
+    word_tags[row["Word"].lower()] = row["POS"]
 
-    word_tags[word] = pos
 
-sentence = "Ibagam mo intoy banag din kali na."
-tokens = sentence.replace("?", "").replace("!", "").replace(".", "").split()
+def tag_sentence(sentence):
+    tokens = sentence.replace(".","").replace(",","").replace("!","").replace("?","").split()
+    tagged = []
+    for token in tokens:
+        tag = word_tags.get(token.lower(), "X")
+        tagged.append(tag)
+    return " ".join(tagged)
 
-tagged =[]
-for token in tokens:
-    token_lower = token.lower()
-    if token_lower in word_tags:
-        tagged.append((token, word_tags[token_lower]))
-    else:
-        tagged.append((token, "UNK"))
-
-print(tagged)
+corpus["pos-tagged"] = corpus["Kankanaey Sentence"].apply(tag_sentence)
+corpus.to_csv("additional-kne-pos.csv", index=False)

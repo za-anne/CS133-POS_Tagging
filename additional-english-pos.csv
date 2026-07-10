@@ -1,0 +1,42 @@
+ID,Sentence,POS Tags
+1,"Trust me, it is the same for me",NOUN PRON PRON VERB DET ADJ ADP PRON
+2,My foot is painful,PRON NOUN VERB ADJ
+3,"I arrived in Baguio, I went to buy potatoes",PRON VERB ADP NOUN PRON VERB PRT VERB NOUN
+4,"Mother went to work abroad, leaving father behind to be a gardener where we live",PRON VERB PRT VERB ADV VERB NOUN ADP PRT VERB DET NOUN ADV PRON VERB
+5,Let's go home early as soon as we finish,VERB VERB ADV ADV ADV ADV ADP PRON VERB
+6,"Maria left Pedro, which is why he is now old and single.",NOUN VERB NOUN DET VERB ADV PRON VERB ADV ADJ CONJ ADJ
+7,"My money went missing when we went to Manila, and how frustrating, I did not notice it immediately.",PRON NOUN VERB VERB ADV PRON VERB PRT NOUN CONJ ADV ADJ PRON VERB ADV VERB PRON ADV
+8,"Pedro is very wealthy, he has a house and a vehicle, and he is also very industrious working in the gardens.",NOUN VERB ADV ADJ PRON VERB DET NOUN CONJ DET NOUN CONJ PRON VERB ADV ADV ADJ VERB ADP DET NOUN
+9,Be understanding to each other,VERB VERB PRT DET ADJ
+10,Be happy and enjoy your life,NOUN ADJ CONJ VERB PRON NOUN
+11,My eyes are in tears,PRON NOUN VERB ADP NOUN
+12,"I will endure, I will do my best",PRON VERB VERB PRON VERB VERB PRON ADJ
+13,I will just take care of my life,PRON VERB ADV VERB NOUN ADP PRON NOUN
+14,My mind keeps on turning,PRON NOUN NOUN ADP VERB
+15,My problems with you are intense,PRON NOUN ADP PRON VERB ADJ
+16,It seems you are in my sight,PRON VERB PRON VERB ADP PRON NOUN
+17,It rained suddenly.,PRON VERB ADV
+18,It will rain.,PRON VERB VERB
+19,It is raining.,PRON VERB VERB
+20,You became heavy.,PRON VERB ADJ
+21,Where is the way leading to your house?,ADV VERB DET NOUN VERB PRT PRON NOUN
+22,The mountain is viewable.,DET NOUN VERB ADJ
+23,Your house can be seen from afar.,PRON NOUN VERB VERB VERB ADP NOUN
+24,Please do not be suicidal.,VERB VERB ADV VERB VERB
+25,You're move is suicidal!,PRON . VERB ADJ
+26,You are an insane person.,PRON VERB DET ADJ NOUN
+27,I can Read the goodness of your character.,PRON VERB VERB DET NOUN ADP PRON NOUN
+28,"I love it here and there is no one 
+disturbing/bothering me.",PRON VERB PRON ADV CONJ DET VERB DET NOUN PRON
+29,"You are good at cooking. 
+",PRON VERB ADJ ADP NOUN
+30,I will take a picture of you.,PRON VERB VERB DET NOUN ADP PRON
+31,Go and take a bath now.,NOUN CONJ VERB DET NOUN ADV
+32,Go to sleep for a bit.,VERB PRT VERB ADP DET NOUN
+33,Bring your packed lunch.,VERB PRON ADJ NOUN
+34,How much is this?,ADV ADJ VERB DET
+35,It is incredibly cold.,PRON VERB ADV ADJ
+36,It is raining outside right now.,PRON VERB VERB ADJ ADV ADV
+37,The sky is very clear.,DET NOUN VERB ADV ADJ
+38,You are my desire.,PRON VERB PRON NOUN
+39,Let us gather or meet up again.,VERB PRON VERB CONJ VERB PRT ADV
