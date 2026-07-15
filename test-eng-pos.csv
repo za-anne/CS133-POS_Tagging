@@ -1,0 +1,201 @@
+ID,Sentence,POS Tags
+1,Lay something over the pot if it has no lid.,NOUN NOUN ADP DET NOUN ADP PRON VERB DET NOUN
+2,I had no sleep.,PRON VERB DET NOUN
+3,Measure it to make it equal.,NOUN PRON PRT VERB PRON ADJ
+4,Squeeze it gently to see if it's soft.,NOUN PRON ADV PRT VERB ADP PRON ADJ
+5,"Eight hours, more or less.",NUM NOUN ADV CONJ ADV
+6,It's starting to rain across the way.,PRON VERB PRT VERB ADP DET NOUN
+7,You send me on the end and you're doing nothing.,PRON VERB PRON ADP DET NOUN CONJ PRON VERB NOUN
+8,That's when the rain arrives that makes a rustling sound in the underbrush.,DET ADV DET NOUN VERB ADP VERB DET VERB NOUN ADP DET NOUN
+9,There was a measurable distance between them.,DET VERB DET ADJ NOUN ADP PRON
+10,Break off the twigs of the coffee bush.,NOUN PRT DET NOUN ADP DET NOUN NOUN
+11,The bathroom is nice and clean.,DET NOUN VERB ADJ CONJ ADJ
+12,Use your bolo to cut the meat into small pieces.,VERB PRON NOUN PRT VERB DET NOUN ADP ADJ NOUN
+13,The wind is stirring the leaves of the trees.,DET NOUN VERB VERB DET NOUN ADP DET NOUN
+14,Really?,ADV
+15,He wants to go home as soon as possible.,PRON VERB PRT VERB NOUN ADV ADV ADP ADJ
+16,My camera was immersed when I crossed the river.,PRON NOUN VERB VERB ADV PRON VERB DET NOUN
+17,Don't let your love be diminished by fear.,VERB VERB PRON NOUN VERB VERB ADP NOUN
+18,It's not full.,PRON ADV ADJ
+19,Nice to meet you.,NOUN PRT VERB PRON
+20,There will be nothing to grind in their grinders.,DET VERB VERB NOUN PRT VERB ADP PRON NOUN
+21,Let's meet up.,VERB VERB PRT
+22,"Even though you said that, it is definitely true",ADV ADP PRON VERB ADP PRON VERB ADV ADJ
+23,Let's go now.,VERB VERB ADV
+24,His voice has changed.,PRON NOUN VERB VERB
+25,"Yes, I will wait.",X PRON VERB VERB
+26,Buses move aside for each other when they meet.,NOUN VERB ADV ADP DET ADJ ADV PRON VERB
+27,What I said was enough to make you turn in your sleep.,PRON PRON VERB VERB ADJ PRT VERB PRON VERB ADP PRON NOUN
+28,Cut your wife's hair straight across.,VERB PRON NOUN NOUN VERB ADP
+29,Your salary will come.,PRON NOUN VERB VERB
+30,Also hold the small pig by the tail.,ADV VERB DET ADJ NOUN ADP DET NOUN
+31,Come again,NOUN ADV
+32,They are unable to push it.,PRON VERB ADJ PRT VERB PRON
+33,He was disappointed,PRON VERB ADJ
+34,Strong rain is pouring.,ADJ NOUN VERB VERB
+35,That is beautiful.,DET VERB ADJ
+36,I'm full.,PRON ADJ
+37,They will surely show him respect.,PRON VERB ADV VERB PRON VERB
+38,What enjoyment will you get from going to Baguio if you have no money?,PRON NOUN VERB PRON VERB ADP VERB PRT VERB ADP PRON VERB DET NOUN
+39,We don't have salt and sugar. ,PRON VERB VERB NOUN CONJ NOUN
+40,Grass and trees grew on the surface of the earth.,NOUN CONJ NOUN VERB ADP DET NOUN ADP DET NOUN
+41,There are many kinds of sweet potato.,DET VERB ADJ NOUN ADP ADJ NOUN
+42,There is no other.,DET VERB DET ADJ
+43,Forgive me.,NUM PRON
+44,Wait for me at the canteen.,NOUN ADP PRON ADP DET NOUN
+45,Why do you keep scratching and scratching?,ADV VERB PRON VERB VERB CONJ VERB
+46,I miss you.,PRON VERB PRON
+47,Get the smallest.,VERB DET ADJ
+48,I feel dizzy and have a fever.,PRON VERB ADV CONJ VERB DET NOUN
+49,Go take shelter.,NOUN VERB NOUN
+50,How many eels have you caught?,ADV ADJ NOUN VERB PRON VERB
+51,Please give me a ganta of rice.,NOUN VERB PRON DET NOUN ADP NOUN
+52,I will get off here.,PRON VERB VERB PRT ADV
+53,You are important to me.,PRON VERB ADJ PRT PRON
+54,It's easy for a baby's head to fall back.,PRON ADJ ADP DET NOUN NOUN PRT VERB ADV
+55,What do you want to give as the sentence?,PRON VERB PRON VERB PRT VERB ADP DET NOUN
+56,I was once an honor student in high school.,PRON VERB ADV DET ADJ NOUN ADP ADJ NOUN
+57,I fear going to the street.,PRON VERB VERB PRT DET NOUN
+58,You are my sanctuary.,PRON VERB PRON ADJ
+59,I grew up with my grandparents.,PRON VERB PRT ADP PRON NOUN
+60,Let's pay for our drinks with a song.,VERB NOUN ADP PRON NOUN ADP DET NOUN
+61,What are you doing?,PRON VERB PRON VERB
+62,Flick the rice grain away with your finger.,ADP DET NOUN NOUN ADV ADP PRON NOUN
+63,Please cut a small slice from that meat.,VERB VERB DET ADJ NOUN ADP DET NOUN
+64,I'm going to court that young lady over there.,PRON VERB PRT NOUN ADP ADJ NOUN ADP ADV
+65,Go make an outlet in the pondfield breach.,NOUN VERB DET NOUN ADP DET NOUN NOUN
+66,The road is muddy because it's rainy season.,DET NOUN VERB ADJ ADP PRON ADJ NOUN
+67,I'll come if I have time.,PRON VERB ADP PRON VERB NOUN
+68,Oh my! My heart is beating.,X PRON PRON NOUN VERB VERB
+69,Don't forget it.,VERB VERB PRON
+70,It is up to you.,PRON VERB PRT PRT PRON
+71,"If you shatter that bogsit jar, you will pay for it.",ADP PRON VERB ADP NOUN NOUN PRON VERB VERB ADP PRON
+72,It's really a good thing that he saved his money.,PRON ADV DET ADJ NOUN ADP PRON VERB PRON NOUN
+73,"I see you don't know how to peel, you cut off a lot.",PRON VERB PRON VERB VERB ADV PRT VERB PRON VERB PRT DET NOUN
+74,Have a nice day!,VERB DET ADJ NOUN
+75,I can sing and dance too.,PRON VERB VERB CONJ VERB ADV
+76,You alligned the two strings perfectly straight.,PRON VERB DET NUM NOUN ADV ADV
+77,Now what did they say made a hole in this flour sack?,ADV PRON VERB PRON VERB VERB DET NOUN ADP DET NOUN NOUN
+78,Make a line in the mud so the small pondfield fish will follow it.,VERB DET NOUN ADP DET NOUN ADP DET ADJ NOUN NOUN VERB VERB PRON
+79,I am a not a tall person.,PRON VERB DET ADV DET ADJ NOUN
+80,Is it/that really the case?,VERB ADV DET NOUN
+81,"Please, understand me.",NOUN VERB PRON
+82,It cannot be found,PRON VERB ADV VERB VERB
+83,Can he crawl as far as the doorway?,VERB PRON VERB ADV ADV ADP DET NOUN
+84,Let's eat.,VERB NOUN
+85,"I am from La Trinidad, Benguet.",PRON VERB ADP NOUN NOUN NOUN
+86,Good afternoon.,ADJ NOUN
+87,Is the water boiling?,VERB DET NOUN NOUN
+88,And what is your cause for being offended at him?,CONJ PRON VERB PRON NOUN ADP VERB VERB ADP PRON
+89,Look for the one that is exactly like it.,NOUN ADP DET NOUN DET VERB ADV ADP PRON
+90,He talks with a stutter.,PRON VERB ADP DET NOUN
+91,Their salaries have been raised.,PRON NOUN VERB VERB VERB
+92,The day is beautiful.,DET NOUN VERB ADJ
+93,We have never seen anything like this.,PRON VERB ADV VERB NOUN ADP DET
+94,Who is that person to whom you are speaking?,PRON VERB DET NOUN PRT PRON PRON VERB VERB
+95,My hometown is beautiful. ,PRON NOUN VERB ADJ
+96,She is beginning to crawl.,PRON VERB VERB PRT VERB
+97,This is a sturdy garment.,DET VERB DET ADJ NOUN
+98,He doesn't like to spend money.,PRON VERB VERB PRT VERB NOUN
+99,Each one will prepare his seedbed.,DET NUM VERB VERB PRON NOUN
+100,Come here.,NOUN ADV
+101,How are you?,ADV VERB PRON
+102,Ma'am would you like to buy a basket? ,VERB PRON ADP PRT VERB DET NOUN
+103,I cook food for my siblings.,PRON VERB NOUN ADP PRON NOUN
+104,I am praying that it will rain.,PRON VERB VERB ADP PRON VERB VERB
+105,Is that vegetable viand not yet salted?,VERB ADP ADJ NOUN ADV ADV VERB
+106,The tire of the bus went flat,DET NOUN ADP DET NOUN VERB ADJ
+107,Where are my keys? ,ADV VERB PRON NOUN
+108,Those that belittled me will be offended.,DET DET VERB PRON VERB VERB VERB
+109,Fianza is Dominglos' neighbor.,NOUN VERB NOUN NOUN
+110,The spring partially dries up in the dry season.,DET NOUN ADV VERB PRT ADP DET ADJ NOUN
+111,The floodwater only eroded it.,DET NOUN ADV VERB PRON
+112,I want to help sick people.,PRON VERB PRT VERB ADJ NOUN
+113,I don't want to sell medicine.,PRON VERB VERB PRT VERB NOUN
+114,"As for the siblings, they went to the hollow log.",ADP ADP DET NOUN PRON VERB PRT DET ADJ NOUN
+115,It's good for you to mingle with other people.,PRON ADJ ADP PRON PRT VERB ADP ADJ NOUN
+116,These things in the sacks are heavy.,DET NOUN ADP DET NOUN VERB ADJ
+117,I won't wake up if you knock tonight.,PRON VERB VERB PRT ADP PRON VERB ADJ
+118,Add the correct amount of salt so it won't be overly salty.,ADP DET ADJ NOUN ADP NOUN ADP PRON VERB VERB ADV NOUN
+119,Pedro has a grudge against Juan on account of his words.,NOUN VERB DET NOUN ADP NOUN ADP NOUN ADP PRON NOUN
+120,What time does the meeting start? ,PRON NOUN VERB DET NOUN NOUN
+121,They are afraid of the snake.,PRON VERB ADJ ADP DET NOUN
+122,You must admittedly suffer various kinds of hardship.,PRON VERB ADV VERB ADJ NOUN ADP NOUN
+123,Tell what topic his words are about.,VERB PRON VERB PRON NOUN VERB ADP
+124,Tell your mother in case you forget.,VERB PRON NOUN ADP NOUN PRON VERB
+125,Go ask for a clarification about what he said.,NOUN NOUN ADP DET NOUN ADP PRON PRON VERB
+126,Your sibling washed the clothes.,PRON VERB VERB DET NOUN
+127,How much do you want me to pay for it? ,ADV ADJ VERB PRON VERB PRON PRT VERB ADP PRON
+128,He quickly ate all of the frog except for the innards.,PRON ADV VERB DET ADP DET NOUN ADP ADP DET NOUN
+129,I am in a separate category as far as salary.,PRON VERB ADP DET ADJ NOUN ADV ADV ADP ADJ
+130,Go chase the chickens from the seedbed.,NOUN VERB DET NOUN ADP DET NOUN
+131,I kept the money you gave.,PRON VERB DET NOUN PRON VERB
+132,This sun is nothing but hot.,DET NOUN VERB NOUN CONJ ADJ
+133,"When the rice seeds are fully grown, they uproot them.",ADV DET NOUN NOUN VERB ADV VERB PRON VERB PRON
+134,Jump over the fence,NOUN ADP DET NOUN
+135,Where will we go?,ADV VERB PRON VERB
+136,I just took a bath.,PRON ADV VERB DET NOUN
+137,Let's do a prank.,VERB VERB DET NOUN
+138,Where is the way to Sumaguing Cave?,ADV VERB DET NOUN PRT VERB NOUN
+139,His voice change is late.,PRON NOUN NOUN VERB ADJ
+140,What is he/she doing now?,PRON VERB VERB ADV
+141,I will relate the way rice is planted.,PRON VERB VERB DET NOUN NOUN VERB VERB
+142,Let's go then.,VERB VERB ADV
+143,Your money was spent little by little.,PRON NOUN VERB VERB ADJ ADP ADJ
+144,The pockmarks ruined the appearance of his face.,DET NOUN VERB DET NOUN ADP PRON NOUN
+145,The ant bites hurt.,DET ADJ NOUN VERB
+146,"Let's have coffee first, then you can go home.",VERB VERB NOUN ADV ADV PRON VERB VERB NOUN
+147,You picked up those fleas in the front yard.,PRON VERB PRT DET NOUN ADP DET ADJ NOUN
+148,I customarily sit here.,PRON ADV VERB ADV
+149,What do you want?,PRON VERB PRON VERB
+150,Her voice is soft.,PRON NOUN VERB ADJ
+151,Let's buy bread. ,VERB VERB NOUN
+152,Bring it so I will peel it after all.,VERB PRON ADV PRON VERB VERB PRON ADP DET
+153,"When there is a program, the children make a racket.",ADV DET VERB DET NOUN DET NOUN VERB DET NOUN
+154,My leg was throbbing yesterday.,PRON NOUN VERB VERB NOUN
+155,Only a little bit of it is finished.,ADV DET ADJ NOUN ADP PRON VERB VERB
+156,He collapsed on the floor because his stomach hurts,PRON VERB ADP DET NOUN ADP PRON NOUN NOUN
+157,It is very windy because there's a typhoon in Cagayan.,PRON VERB ADV ADJ ADP DET DET NOUN ADP NOUN
+158,The drunk man fell over the cliff.,DET NOUN NOUN VERB ADP DET NOUN
+159,"Sometimes, I sing for my patients.",ADV PRON VERB ADP PRON NOUN
+160,Have you got one?,VERB PRON VERB NUM
+161,After dark.,ADP NOUN
+162,Go home early.,NOUN ADV ADV
+163,The person fell down the cliff along which he walked.,DET NOUN VERB ADV DET NOUN ADP DET PRON VERB
+164,Soak the rice stuck to the clay pot so that you can wash it later,NOUN DET NOUN VERB PRT DET NOUN NOUN ADP ADP PRON VERB VERB PRON ADV
+165,Are you lost?,NOUN PRON VERB
+166,Stop giving me a hard time.,NOUN VERB PRON DET ADJ NOUN
+167,I am still learning how to speak Ilocano. ,PRON VERB ADV VERB ADV PRT VERB NOUN
+168,At night is when you wrap yourself in a blanket.,ADP NOUN VERB ADV PRON VERB PRON ADP DET NOUN
+169,Think positive.,NOUN ADJ
+170,I saw you yesterday.,PRON VERB PRON NOUN
+171,I saw the ghost.,PRON VERB DET NOUN
+172,Feed that sweet potato to Rosa by hand.,NOUN DET VERB NOUN PRT NOUN ADP NOUN
+173,Dip it out of the rice beer jar.,VERB PRON ADP ADP DET NOUN NOUN NOUN
+174,"I'm fed up, it keeps raining and raining!",PRON VERB PRT PRON VERB VERB CONJ VERB
+175,My hands were numb from transplanting the rice seedlings.,PRON NOUN VERB ADJ ADP VERB DET NOUN NOUN
+176,The carabao's hide by contrast is taut.,DET NOUN NOUN ADP NOUN VERB ADJ
+177,Please transfer the sweet potatoes to another container.,NOUN VERB DET NOUN NOUN PRT DET NOUN
+178,I'd like to take a nap.,PRON VERB PRT VERB DET NOUN
+179,How old are you? ,ADV ADJ VERB PRON
+180,Where'd he find that? It even looks rusty.,ADV PRON VERB ADP PRON ADV VERB NOUN
+181,It's my first time to see a packframe.,PRON PRON ADJ NOUN PRT VERB DET NOUN
+182,You should be hardworking. ,PRON VERB VERB VERB
+183,It is what I believed.,PRON VERB PRON PRON VERB
+184,I don't remember.,PRON VERB VERB
+185,"Its stain won't come out, it must be soaked.",PRON NOUN VERB VERB PRT PRON VERB VERB VERB
+186,His work was quickly finished.,PRON NOUN VERB ADV VERB
+187,How come you are killing that chicken for no reason?,ADV VERB PRON VERB VERB ADP NOUN ADP DET NOUN
+188,It's as if I don't fit in the chair.,PRON ADP ADP PRON VERB VERB ADP DET NOUN
+189,Those bananas are overly ripe.,DET NOUN VERB ADV ADJ
+190,Don't squeeze the bananas.,VERB VERB DET NOUN
+191,See you guys soon.,VERB PRON ADJ ADV
+192,Clean out that ear if you don't hear.,VERB PRT ADP VERB ADP PRON VERB VERB
+193,How come your throat is scratchy?,ADV VERB PRON NOUN VERB VERB
+194,He is starting to eat early. He should wait until the prayer is finished.,PRON VERB VERB PRT VERB ADJ PRON VERB VERB ADP DET NOUN VERB VERB
+195,You have no choice but to believe it.,PRON VERB DET NOUN CONJ PRT VERB PRON
+196,Climb down here.,NOUN ADV ADV
+197,I will wait for you.,PRON VERB VERB ADP PRON
+198,I am a trustworthy person.,PRON VERB DET ADJ NOUN
+199,Kindly be quiet so that I will be the one to speak.,ADV VERB ADJ ADP ADP PRON VERB VERB DET NUM PRT VERB
+200,You are walking along the edge.,PRON VERB VERB ADP DET NOUN

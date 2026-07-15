@@ -2,12 +2,12 @@ import pandas as pd
 from collections import Counter
 import re
 
-lexicon = pd.read_csv("kankanaey-lexicon.csv")
+tagged_words = pd.read_csv("kankanaey-words.csv")
 
 file = pd.read_csv("kankanaey-sentences.csv")
 counter = Counter()
 
-lexicon_dict = dict(zip(lexicon["Word"].str.lower(), lexicon["POS"]))
+reference = dict(zip(tagged_words["Word"].str.lower(), tagged_words["POS"]))
 
 for sentence in file ["Kankanaey Sentence"]:
     words = re.findall(r"\b[\w-]+\b", sentence.lower())
@@ -18,11 +18,11 @@ unique_words = sorted(counter.keys())
 results = []
 
 for word in unique_words:
-   if word in lexicon_dict:
+   if word in reference:
        results.append({
               "Word": word,
               "Frequency": counter[word],
-              "POS": lexicon_dict[word],
+              "POS": reference[word],
               "Status": "Found"
        })
    else:
